@@ -4981,8 +4981,8 @@
       "EMLI.MI": 4,
       "NTSX.MI": 3
     },
-    "ret_port": 0.403,
-    "ret_iwmo": 2.9227,
-    "ret_vnga80": 1.4044
+    "ret_port": 0.0,
+    "ret_iwmo": 0.0,
+    "ret_vnga80": 0.0
   }
 ]

@@ -15,7 +15,7 @@
       "mom_weight": 38.8,
       "macro_weight": 61.2,
       "rebalance": "HOLD",
-      "rebalance_reason": "Portafoglio stabile (dev max 2.0%)",
+      "rebalance_reason": "Portafoglio stabile (dev max 0.0%)",
       "portfolio": [
         {
           "ticker": "XEON",
@@ -27,8 +27,8 @@
           "currency": "EUR",
           "fiscal": "ETF",
           "weight": 33,
-          "weight_prev": 35,
-          "weight_delta": -2,
+          "weight_prev": 33,
+          "weight_delta": 0,
           "macro_score": 23,
           "momentum_score": 59,
           "final_score": 37,
@@ -67,8 +67,8 @@
           "currency": "USD",
           "fiscal": "ETP",
           "weight": 10,
-          "weight_prev": 9,
-          "weight_delta": 1,
+          "weight_prev": 10,
+          "weight_delta": 0,
           "macro_score": 52,
           "momentum_score": 74,
           "final_score": 70,
@@ -107,8 +107,8 @@
           "currency": "USD",
           "fiscal": "ETP",
           "weight": 8,
-          "weight_prev": 6,
-          "weight_delta": 2,
+          "weight_prev": 8,
+          "weight_delta": 0,
           "macro_score": 53,
           "momentum_score": 100,
           "final_score": 71,
@@ -207,8 +207,8 @@
           "currency": "EUR",
           "fiscal": "ETP",
           "weight": 4,
-          "weight_prev": 5,
-          "weight_delta": -1,
+          "weight_prev": 4,
+          "weight_delta": 0,
           "macro_score": 53,
           "momentum_score": 54,
           "final_score": 54,
@@ -241,7 +241,7 @@
         "COMMODITY": 50,
         "CASH": 50
       },
-      "generated_at": "2026-12-02T12:11:28.469568+00:00"
+      "generated_at": "2026-12-02T14:00:12.904260+00:00"
     },
     {
       "date": "2026-12-01",

@@ -4472,8 +4472,8 @@
       "NTSG.MI": 5,
       "NTSZ.MI": 4
     },
-    "ret_port": 0.9333,
-    "ret_iwmo": 1.3652,
-    "ret_vnga80": 0.9195
+    "ret_port": 0.0,
+    "ret_iwmo": 0.0,
+    "ret_vnga80": 0.0
   }
 ]

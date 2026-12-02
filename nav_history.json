@@ -4981,8 +4981,8 @@
       "NTSG.MI": 4,
       "WRTY.MI": 3
     },
-    "ret_port": 0.4376,
-    "ret_iwmo": 1.3652,
-    "ret_vnga80": 0.9195
+    "ret_port": 0.0,
+    "ret_iwmo": 0.0,
+    "ret_vnga80": 0.0
   }
 ]

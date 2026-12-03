@@ -4478,39 +4478,39 @@
   },
   {
     "date": "2026-12-03",
-    "nav": 106.0117,
-    "iwmo": 86.3593,
-    "vnga80": 101.5769,
+    "nav": 106.2108,
+    "iwmo": 86.9362,
+    "vnga80": 101.714,
     "prices": {
-      "XEON.MI": 150.939,
-      "WSPX.MI": 41.56,
-      "WNAS.MI": 36.98,
-      "WWRD.MI": 25.69,
-      "CRUD.MI": 15.632,
-      "WS5X.MI": 45.08,
-      "WRTY.MI": 36.8,
-      "NTSX.MI": 38.56,
-      "NTSG.MI": 29.235,
+      "XEON.MI": 150.9644,
+      "WSPX.MI": 41.655,
+      "WNAS.MI": 36.885,
+      "WWRD.MI": 25.785,
+      "CRUD.MI": 15.674,
+      "WS5X.MI": 45.645,
+      "WRTY.MI": 36.61,
+      "NTSX.MI": 38.83,
+      "NTSG.MI": 29.345,
       "NTSZ.MI": 27.365
     },
     "bench_px": {
-      "IWMO.MI": 92.80999755859375,
-      "VNGA80.MI": 44.45000076293945
+      "IWMO.MI": 93.43000030517578,
+      "VNGA80.MI": 44.5099983215332
     },
     "weights": {
-      "XEON.MI": 35,
+      "XEON.MI": 34,
       "WSPX.MI": 10,
       "WNAS.MI": 10,
       "WWRD.MI": 9,
-      "CRUD.MI": 7,
-      "WS5X.MI": 7,
+      "CRUD.MI": 8,
+      "WS5X.MI": 8,
       "WRTY.MI": 6,
       "NTSX.MI": 6,
       "NTSG.MI": 5,
-      "NTSZ.MI": 5
+      "NTSZ.MI": 4
     },
-    "ret_port": 0.0,
-    "ret_iwmo": 0.0,
-    "ret_vnga80": 0.0
+    "ret_port": 0.1878,
+    "ret_iwmo": 0.668,
+    "ret_vnga80": 0.135
   }
 ]

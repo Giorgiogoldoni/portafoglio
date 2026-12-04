@@ -4535,19 +4535,19 @@
       "VNGA80.MI": 44.67499923706055
     },
     "weights": {
-      "XEON.MI": 33,
+      "XEON.MI": 36,
       "WSPX.MI": 10,
       "WNAS.MI": 10,
       "WWRD.MI": 9,
-      "WRTY.MI": 8,
-      "NTSX.MI": 8,
+      "WRTY.MI": 7,
+      "NTSX.MI": 6,
       "CRUD.MI": 6,
       "WS5X.MI": 6,
       "NTSG.MI": 5,
       "XMME.MI": 5
     },
-    "ret_port": 0.2599,
-    "ret_iwmo": 1.6911,
-    "ret_vnga80": 0.3707
+    "ret_port": 0.0,
+    "ret_iwmo": 0.0,
+    "ret_vnga80": 0.0
   }
 ]

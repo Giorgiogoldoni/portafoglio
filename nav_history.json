@@ -5040,9 +5040,9 @@
       "WWRD.MI": 25.84,
       "STHY.MI": 82.74,
       "NTSX.MI": 38.895,
+      "NTSG.MI": 29.4,
       "CRUD.MI": 15.528,
       "EIMI.MI": 45.91,
-      "NTSG.MI": 29.4,
       "WRTY.MI": 37.045
     },
     "bench_px": {
@@ -5050,17 +5050,17 @@
       "VNGA80.MI": 44.67499923706055
     },
     "weights": {
-      "XEON.MI": 35,
+      "XEON.MI": 32,
       "PJS1.MI": 14,
       "XGIU.MI": 11,
-      "WSPX.MI": 6,
-      "WNAS.MI": 6,
+      "WSPX.MI": 7,
+      "WNAS.MI": 7,
       "WWRD.MI": 5,
       "STHY.MI": 5,
       "NTSX.MI": 4,
+      "NTSG.MI": 4,
       "CRUD.MI": 4,
       "EIMI.MI": 4,
-      "NTSG.MI": 3,
       "WRTY.MI": 3
     },
     "ret_port": 0.0,

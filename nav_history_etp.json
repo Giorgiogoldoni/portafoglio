@@ -4583,8 +4583,8 @@
       "NTSG.MI": 5,
       "CRUD.MI": 5
     },
-    "ret_port": -0.835,
-    "ret_iwmo": -1.0315,
-    "ret_vnga80": -0.7834
+    "ret_port": 0.0,
+    "ret_iwmo": 0.0,
+    "ret_vnga80": 0.0
   }
 ]

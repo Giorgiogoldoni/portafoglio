@@ -5145,8 +5145,8 @@
       "CRUD.MI": 3,
       "WRTY.MI": 3
     },
-    "ret_port": -0.2022,
-    "ret_iwmo": -2.0738,
-    "ret_vnga80": -1.4664
+    "ret_port": 0.0,
+    "ret_iwmo": 0.0,
+    "ret_vnga80": 0.0
   }
 ]

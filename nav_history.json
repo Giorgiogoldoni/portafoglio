@@ -5230,5 +5230,46 @@
     "ret_port": 0.0,
     "ret_iwmo": 0.0,
     "ret_vnga80": 0.0
+  },
+  {
+    "date": "2026-12-11",
+    "nav": 106.5726,
+    "iwmo": 87.8757,
+    "vnga80": 100.597,
+    "prices": {
+      "XEON.MI": 151.05,
+      "PJS1.MI": 97.224,
+      "XGIU.MI": 23.18,
+      "PHAU.MI": 322.13,
+      "STHY.MI": 82.31,
+      "SMEA.MI": 107.16,
+      "XASX.MI": 511.05,
+      "EUHI.MI": 9.064,
+      "EUHA.MI": 12.34,
+      "NTSG.MI": 29.15,
+      "EMLI.MI": 57.89,
+      "NTSX.MI": 38.045
+    },
+    "bench_px": {
+      "IWMO.MI": 92.95999908447266,
+      "VNGA80.MI": 43.810001373291016
+    },
+    "weights": {
+      "XEON.MI": 31,
+      "PJS1.MI": 17,
+      "XGIU.MI": 13,
+      "PHAU.MI": 6,
+      "STHY.MI": 6,
+      "SMEA.MI": 5,
+      "XASX.MI": 5,
+      "EUHI.MI": 5,
+      "EUHA.MI": 4,
+      "NTSG.MI": 3,
+      "EMLI.MI": 3,
+      "NTSX.MI": 2
+    },
+    "ret_port": 0.0914,
+    "ret_iwmo": 0.8134,
+    "ret_vnga80": 0.0571
   }
 ]

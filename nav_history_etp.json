@@ -4805,8 +4805,8 @@
       "NTSG.MI": 5,
       "NTSX.MI": 5
     },
-    "ret_port": -0.0076,
-    "ret_iwmo": -0.2743,
-    "ret_vnga80": -0.0689
+    "ret_port": 0.0,
+    "ret_iwmo": 0.0,
+    "ret_vnga80": 0.0
   }
 ]

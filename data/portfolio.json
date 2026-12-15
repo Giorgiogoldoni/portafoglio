@@ -26,13 +26,13 @@
           "weight_prev": 36,
           "weight_delta": 0,
           "macro_score": 20,
-          "momentum_score": 73,
+          "momentum_score": 65,
           "quality_score": 95,
-          "final_score": 47,
-          "price": 151.095,
-          "ret_1w": 0.05,
-          "ret_4w": 0.2,
-          "ret_12w": 0.57
+          "final_score": 45,
+          "price": 151.112,
+          "ret_1w": 0.07,
+          "ret_4w": 0.21,
+          "ret_12w": 0.58
         },
         {
           "ticker": "PJS1",
@@ -47,13 +47,13 @@
           "weight_prev": 15,
           "weight_delta": 0,
           "macro_score": 62,
-          "momentum_score": 73,
+          "momentum_score": 66,
           "quality_score": 90,
-          "final_score": 70,
-          "price": 97.282,
-          "ret_1w": 0.06,
-          "ret_4w": 0.29,
-          "ret_12w": 0.59
+          "final_score": 67,
+          "price": 97.315,
+          "ret_1w": 0.09,
+          "ret_4w": 0.31,
+          "ret_12w": 0.58
         },
         {
           "ticker": "XGIU",
@@ -71,10 +71,10 @@
           "momentum_score": 100,
           "quality_score": 88,
           "final_score": 74,
-          "price": 23.363,
-          "ret_1w": 1.05,
-          "ret_4w": 2.55,
-          "ret_12w": 4.77
+          "price": 23.431,
+          "ret_1w": 1.42,
+          "ret_4w": 2.98,
+          "ret_12w": 4.79
         },
         {
           "ticker": "STHY",
@@ -92,10 +92,10 @@
           "momentum_score": 95,
           "quality_score": 84,
           "final_score": 54,
-          "price": 82.87,
-          "ret_1w": 0.23,
-          "ret_4w": 2.06,
-          "ret_12w": 4.61
+          "price": 83.19,
+          "ret_1w": 1.03,
+          "ret_4w": 2.09,
+          "ret_12w": 4.92
         },
         {
           "ticker": "PHAU",
@@ -110,13 +110,13 @@
           "weight_prev": 6,
           "weight_delta": 0,
           "macro_score": 56,
-          "momentum_score": 27,
+          "momentum_score": 5,
           "quality_score": 88,
-          "final_score": 52,
-          "price": 318.81,
-          "ret_1w": -0.62,
-          "ret_4w": -2.2,
-          "ret_12w": -9.48
+          "final_score": 46,
+          "price": 316.02,
+          "ret_1w": -1.35,
+          "ret_4w": -2.68,
+          "ret_12w": -10.2
         },
         {
           "ticker": "EMLI",
@@ -131,13 +131,13 @@
           "weight_prev": 4,
           "weight_delta": 0,
           "macro_score": 15,
-          "momentum_score": 90,
+          "momentum_score": 87,
           "quality_score": 78,
-          "final_score": 47,
-          "price": 58.31,
-          "ret_1w": 0.62,
-          "ret_4w": 1.7,
-          "ret_12w": 3.34
+          "final_score": 46,
+          "price": 58.45,
+          "ret_1w": 1.09,
+          "ret_4w": 1.9,
+          "ret_12w": 3.21
         },
         {
           "ticker": "EUHI",
@@ -152,34 +152,13 @@
           "weight_prev": 4,
           "weight_delta": 0,
           "macro_score": 24,
-          "momentum_score": 68,
-          "quality_score": 82,
-          "final_score": 46,
-          "price": 9.062,
-          "ret_1w": -0.06,
-          "ret_4w": -0.09,
-          "ret_12w": -0.35
-        },
-        {
-          "ticker": "STHE",
-          "ticker_full": "STHE.MI",
-          "name": "PIMCO US ST HY EUR",
-          "cat": "BOND_HY",
-          "sub": "US_HY_EUR",
-          "risk_factor": 1.0,
-          "currency": "EUR",
-          "fiscal": "ETF",
-          "weight": 4,
-          "weight_prev": 4,
-          "weight_delta": 0,
-          "macro_score": 26,
           "momentum_score": 60,
-          "quality_score": 83,
-          "final_score": 45,
-          "price": 67.95,
-          "ret_1w": -0.29,
-          "ret_4w": -0.42,
-          "ret_12w": -2.06
+          "quality_score": 82,
+          "final_score": 44,
+          "price": 9.056,
+          "ret_1w": -0.13,
+          "ret_4w": 0.02,
+          "ret_12w": -0.47
         },
         {
           "ticker": "EUHA",
@@ -194,13 +173,34 @@
           "weight_prev": 4,
           "weight_delta": 0,
           "macro_score": 23,
-          "momentum_score": 68,
+          "momentum_score": 62,
           "quality_score": 81,
-          "final_score": 45,
-          "price": 12.328,
-          "ret_1w": -0.31,
-          "ret_4w": 0.02,
-          "ret_12w": -0.23
+          "final_score": 43,
+          "price": 12.338,
+          "ret_1w": -0.13,
+          "ret_4w": 0.21,
+          "ret_12w": -0.24
+        },
+        {
+          "ticker": "STHE",
+          "ticker_full": "STHE.MI",
+          "name": "PIMCO US ST HY EUR",
+          "cat": "BOND_HY",
+          "sub": "US_HY_EUR",
+          "risk_factor": 1.0,
+          "currency": "EUR",
+          "fiscal": "ETF",
+          "weight": 4,
+          "weight_prev": 4,
+          "weight_delta": 0,
+          "macro_score": 26,
+          "momentum_score": 52,
+          "quality_score": 83,
+          "final_score": 42,
+          "price": 67.99,
+          "ret_1w": -0.12,
+          "ret_4w": -0.26,
+          "ret_12w": -2.04
         },
         {
           "ticker": "NTSX",
@@ -215,13 +215,13 @@
           "weight_prev": 3,
           "weight_delta": 0,
           "macro_score": 37,
-          "momentum_score": 48,
+          "momentum_score": 46,
           "quality_score": 87,
-          "final_score": 48,
-          "price": 37.645,
-          "ret_1w": -1.85,
-          "ret_4w": -2.8,
-          "ret_12w": -1.1
+          "final_score": 47,
+          "price": 37.74,
+          "ret_1w": -0.42,
+          "ret_4w": -1.81,
+          "ret_12w": -1.49
         },
         {
           "ticker": "NTSG",
@@ -236,13 +236,13 @@
           "weight_prev": 3,
           "weight_delta": 0,
           "macro_score": 35,
-          "momentum_score": 52,
+          "momentum_score": 49,
           "quality_score": 86,
-          "final_score": 48,
-          "price": 28.585,
-          "ret_1w": -2.27,
-          "ret_4w": -2.51,
-          "ret_12w": 0.25
+          "final_score": 47,
+          "price": 28.805,
+          "ret_1w": -0.26,
+          "ret_4w": -2.52,
+          "ret_12w": 0.23
         },
         {
           "ticker": "WRTY",
@@ -257,13 +257,13 @@
           "weight_prev": 3,
           "weight_delta": 0,
           "macro_score": 23,
-          "momentum_score": 80,
+          "momentum_score": 60,
           "quality_score": 75,
-          "final_score": 48,
-          "price": 36.435,
-          "ret_1w": 0.19,
-          "ret_4w": -0.79,
-          "ret_12w": 3.82
+          "final_score": 42,
+          "price": 36.205,
+          "ret_1w": -0.44,
+          "ret_4w": -1.42,
+          "ret_12w": 1.77
         }
       ],
       "macro_breakdown": {
@@ -274,7 +274,7 @@
         "GOLD": 6,
         "CASH": 36
       },
-      "generated_at": "2026-12-15T07:20:56.455351+00:00"
+      "generated_at": "2026-12-15T11:06:48.227003+00:00"
     },
     {
       "date": "2026-12-12",

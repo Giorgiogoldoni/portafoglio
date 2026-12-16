@@ -12,7 +12,7 @@
         "GEO_SHOCK": 41
       },
       "rebalance": "HOLD",
-      "rebalance_reason": "Portafoglio stabile (dev max 1.0%)",
+      "rebalance_reason": "Portafoglio stabile (dev max 0.0%)",
       "portfolio": [
         {
           "ticker": "XEON",
@@ -129,8 +129,8 @@
           "currency": "EUR",
           "fiscal": "ETF",
           "weight": 5,
-          "weight_prev": 4,
-          "weight_delta": 1,
+          "weight_prev": 5,
+          "weight_delta": 0,
           "macro_score": 23,
           "momentum_score": 60,
           "quality_score": 82,
@@ -255,8 +255,8 @@
           "currency": "USD",
           "fiscal": "ETP",
           "weight": 2,
-          "weight_prev": 3,
-          "weight_delta": -1,
+          "weight_prev": 2,
+          "weight_delta": 0,
           "macro_score": 22,
           "momentum_score": 60,
           "quality_score": 75,
@@ -275,7 +275,7 @@
         "GOLD": 6,
         "CASH": 36
       },
-      "generated_at": "2026-12-16T02:55:12.638548+00:00"
+      "generated_at": "2026-12-16T04:39:37.071221+00:00"
     },
     {
       "date": "2026-12-15",

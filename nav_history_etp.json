@@ -4816,13 +4816,13 @@
     "vnga80": 98.2633,
     "prices": {
       "XEON.MI": 151.1125,
-      "NTSZ.MI": 27.365,
       "WS5X.MI": 44.16,
+      "PHAU.MI": 318.14,
       "WWRD.MI": 24.55,
       "WSPX.MI": 39.45,
+      "NTSZ.MI": 27.365,
       "WNAS.MI": 35.435,
       "WRTY.MI": 35.48,
-      "XCHA.MI": 17.43,
       "NTSX.MI": 37.155,
       "NTSG.MI": 28.295
     },
@@ -4831,14 +4831,14 @@
       "VNGA80.MI": 43.0
     },
     "weights": {
-      "XEON.MI": 40,
-      "NTSZ.MI": 8,
-      "WS5X.MI": 8,
+      "XEON.MI": 37,
+      "WS5X.MI": 9,
+      "PHAU.MI": 8,
       "WWRD.MI": 8,
-      "WSPX.MI": 7,
+      "WSPX.MI": 8,
+      "NTSZ.MI": 7,
       "WNAS.MI": 7,
       "WRTY.MI": 6,
-      "XCHA.MI": 6,
       "NTSX.MI": 5,
       "NTSG.MI": 5
     },

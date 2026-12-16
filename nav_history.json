@@ -5368,28 +5368,28 @@
       "EUHA.MI": 12.334,
       "PHAU.MI": 318.14,
       "EMLI.MI": 58.47,
-      "STHE.MI": 67.78,
       "NTSX.MI": 37.155,
       "NTSG.MI": 28.295,
-      "NTSZ.MI": 27.365
+      "NTSZ.MI": 27.365,
+      "WRTY.MI": 35.48
     },
     "bench_px": {
       "IWMO.MI": 89.47000122070312,
       "VNGA80.MI": 43.0
     },
     "weights": {
-      "XEON.MI": 35,
+      "XEON.MI": 33,
       "PJS1.MI": 14,
       "XGIU.MI": 11,
       "STHY.MI": 7,
       "EUHI.MI": 6,
-      "EUHA.MI": 5,
-      "PHAU.MI": 5,
-      "EMLI.MI": 4,
-      "STHE.MI": 4,
+      "EUHA.MI": 6,
+      "PHAU.MI": 6,
+      "EMLI.MI": 5,
       "NTSX.MI": 3,
       "NTSG.MI": 3,
-      "NTSZ.MI": 3
+      "NTSZ.MI": 3,
+      "WRTY.MI": 3
     },
     "ret_port": 0.0,
     "ret_iwmo": 0.0,

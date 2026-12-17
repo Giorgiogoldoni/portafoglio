@@ -5397,16 +5397,16 @@
   },
   {
     "date": "2026-12-17",
-    "nav": 106.5913,
+    "nav": 106.5299,
     "iwmo": 85.1816,
     "vnga80": 98.3926,
     "prices": {
       "XEON.MI": 151.1523,
-      "PJS1.MI": 97.36,
+      "PJS1.MI": 97.1177,
       "XGIU.MI": 23.521,
       "STHY.MI": 83.47,
       "PHAU.MI": 313.68,
-      "EUHI.MI": 9.06,
+      "EUHI.MI": 9.0257,
       "EUHA.MI": 12.32,
       "CRUD.MI": 14.61,
       "EMLI.MI": 58.78,
@@ -5432,7 +5432,7 @@
       "NTSG.MI": 3,
       "NTSX.MI": 3
     },
-    "ret_port": 0.0,
+    "ret_port": -0.0576,
     "ret_iwmo": 0.0,
     "ret_vnga80": 0.0
   }

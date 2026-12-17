@@ -53,7 +53,7 @@
           "momentum_score": 72,
           "quality_score": 90,
           "final_score": 59,
-          "price": 97.36,
+          "price": 97.1177,
           "ret_1w": 0.14,
           "ret_4w": 0.38,
           "ret_12w": 0.67
@@ -137,7 +137,7 @@
           "momentum_score": 69,
           "quality_score": 82,
           "final_score": 50,
-          "price": 9.06,
+          "price": 9.0257,
           "ret_1w": -0.04,
           "ret_4w": 0.4,
           "ret_12w": -0.25
@@ -279,7 +279,7 @@
         "ENERGY": 4,
         "CASH": 33
       },
-      "generated_at": "2026-12-17T18:48:45.518667+00:00"
+      "generated_at": "2026-12-17T20:41:05.211067+00:00"
     },
     {
       "date": "2026-12-16",

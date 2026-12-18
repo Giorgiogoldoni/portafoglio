@@ -5449,9 +5449,9 @@
       "WSPX.MI": 40.82,
       "WNAS.MI": 37.2,
       "WWRD.MI": 25.2,
-      "PHAU.MI": 317.8,
       "CRUD.MI": 15.126,
       "EMLI.MI": 58.37,
+      "XCHA.MI": 17.608,
       "NTSX.MI": 38.085,
       "NTSG.MI": 28.865
     },
@@ -5460,21 +5460,21 @@
       "VNGA80.MI": 43.790000915527344
     },
     "weights": {
-      "XEON.MI": 33,
+      "XEON.MI": 34,
       "PJS1.MI": 13,
       "XGIU.MI": 11,
       "STHY.MI": 7,
       "WSPX.MI": 6,
       "WNAS.MI": 6,
       "WWRD.MI": 5,
-      "PHAU.MI": 5,
       "CRUD.MI": 4,
       "EMLI.MI": 4,
+      "XCHA.MI": 4,
       "NTSX.MI": 3,
       "NTSG.MI": 3
     },
-    "ret_port": 0.2163,
-    "ret_iwmo": 3.2183,
-    "ret_vnga80": 2.1937
+    "ret_port": 0.0,
+    "ret_iwmo": 0.0,
+    "ret_vnga80": 0.0
   }
 ]

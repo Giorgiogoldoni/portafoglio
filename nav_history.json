@@ -5449,8 +5449,8 @@
       "WSPX.MI": 40.82,
       "WNAS.MI": 37.2,
       "WWRD.MI": 25.2,
-      "CRUD.MI": 15.126,
       "EMLI.MI": 58.37,
+      "CRUD.MI": 15.126,
       "XCHA.MI": 17.608,
       "NTSX.MI": 38.085,
       "NTSG.MI": 28.865
@@ -5462,13 +5462,13 @@
     "weights": {
       "XEON.MI": 34,
       "PJS1.MI": 13,
-      "XGIU.MI": 11,
+      "XGIU.MI": 10,
       "STHY.MI": 7,
       "WSPX.MI": 6,
       "WNAS.MI": 6,
-      "WWRD.MI": 5,
-      "CRUD.MI": 4,
+      "WWRD.MI": 6,
       "EMLI.MI": 4,
+      "CRUD.MI": 4,
       "XCHA.MI": 4,
       "NTSX.MI": 3,
       "NTSG.MI": 3

@@ -5596,8 +5596,8 @@
       "WNAS.MI": 3,
       "SMEA.MI": 3
     },
-    "ret_port": 0.4683,
-    "ret_iwmo": 0.6128,
-    "ret_vnga80": 1.393
+    "ret_port": 0.0,
+    "ret_iwmo": 0.0,
+    "ret_vnga80": 0.0
   }
 ]

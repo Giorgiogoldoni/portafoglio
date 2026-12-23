@@ -5006,8 +5006,8 @@
       "WNAS.MI": 37.495,
       "WWRD.MI": 25.725,
       "NTSX.MI": 38.895,
-      "NTSG.MI": 29.53,
       "WSPE.MI": 27.13,
+      "NTSG.MI": 29.53,
       "WS5X.MI": 45.37,
       "WRTY.MI": 35.775
     },
@@ -5016,16 +5016,16 @@
       "VNGA80.MI": 44.400001525878906
     },
     "weights": {
-      "XEON.MI": 46,
-      "CRUD.MI": 10,
-      "WSPX.MI": 8,
-      "WNAS.MI": 7,
-      "WWRD.MI": 7,
+      "XEON.MI": 39,
+      "CRUD.MI": 9,
+      "WSPX.MI": 9,
+      "WNAS.MI": 9,
+      "WWRD.MI": 8,
       "NTSX.MI": 6,
+      "WSPE.MI": 6,
       "NTSG.MI": 5,
-      "WSPE.MI": 4,
-      "WS5X.MI": 4,
-      "WRTY.MI": 3
+      "WS5X.MI": 5,
+      "WRTY.MI": 4
     },
     "ret_port": 0.0,
     "ret_iwmo": 0.0,

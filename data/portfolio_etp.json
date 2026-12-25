@@ -13,7 +13,7 @@
       "mom_weight": 58.8,
       "macro_weight": 41.2,
       "rebalance": "HOLD",
-      "rebalance_reason": "Portafoglio stabile (dev max 1.0%)",
+      "rebalance_reason": "Portafoglio stabile (dev max 0.0%)",
       "portfolio": [
         {
           "ticker": "XEON",
@@ -45,8 +45,8 @@
           "currency": "USD",
           "fiscal": "ETP",
           "weight": 9,
-          "weight_prev": 10,
-          "weight_delta": -1,
+          "weight_prev": 9,
+          "weight_delta": 0,
           "macro_score": 46,
           "momentum_score": 100,
           "final_score": 89,
@@ -125,8 +125,8 @@
           "currency": "USD",
           "fiscal": "ETP",
           "weight": 6,
-          "weight_prev": 5,
-          "weight_delta": 1,
+          "weight_prev": 6,
+          "weight_delta": 0,
           "macro_score": 57,
           "momentum_score": 85,
           "final_score": 73,
@@ -239,7 +239,7 @@
         "COMMODITY": 50,
         "CASH": 50
       },
-      "generated_at": "2026-12-25T14:43:14.145443+00:00"
+      "generated_at": "2026-12-25T17:04:40.127086+00:00"
     },
     {
       "date": "2026-12-24",

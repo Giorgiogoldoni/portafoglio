@@ -5164,11 +5164,11 @@
       "VNGA80.MI": 44.630001068115234
     },
     "weights": {
-      "XEON.MI": 34,
+      "XEON.MI": 32,
       "WNAS.MI": 11,
-      "WSPX.MI": 10,
+      "WSPX.MI": 11,
       "WWRD.MI": 9,
-      "WS5X.MI": 8,
+      "WS5X.MI": 9,
       "NTSX.MI": 6,
       "NTSG.MI": 6,
       "WSPE.MI": 6,

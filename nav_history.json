@@ -5828,17 +5828,17 @@
       "VNGA80.MI": 45.01499938964844
     },
     "weights": {
-      "XEON.MI": 36,
-      "PJS1.MI": 12,
+      "XEON.MI": 35,
+      "PJS1.MI": 11,
       "XGIU.MI": 9,
       "WWRD.MI": 6,
       "WSPX.MI": 6,
       "STHY.MI": 6,
-      "WS5X.MI": 5,
+      "WS5X.MI": 6,
       "SMEA.MI": 5,
       "WNAS.MI": 5,
       "NTSG.MI": 4,
-      "NTSX.MI": 3,
+      "NTSX.MI": 4,
       "NTSZ.MI": 3
     },
     "ret_port": 0.0,
